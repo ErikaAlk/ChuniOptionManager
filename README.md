@@ -177,6 +177,10 @@ packaging/         app.spec / installer.iss / build.py / app.ico
 tests/             129 条，pytest
 ```
 
+## 更新记录
+
+各版本的变化见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 许可
 
 [MIT](LICENSE) © Erika
