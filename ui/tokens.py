@@ -11,7 +11,7 @@
 Qt 线的另外两个项目（cun、superpicky-universal）照抄时只需要换这一个文件里的值。
 
 色值由 OKLCH 生成后人工校准，校准过程和实测对比度记在 :data:`OVERRIDES` 与
-``更新记录.md``。**运行时不依赖任何生成器**，改色只改这里。
+``CHANGELOG.md``。**运行时不依赖任何生成器**，改色只改这里。
 
 用 ``python -m ui.tokens`` 打印解析后的全套 Token（规范 10.1 第 6 条）。
 """
